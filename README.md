@@ -179,3 +179,4 @@
 - [用户体验问卷](https://f.wps.cn/g/DLUqR4jB)
 **💡 如果这个插件对您有帮助，请给我们一个 ⭐ Star！**
 # ObShare-Batch
+# ObShare-Batch
